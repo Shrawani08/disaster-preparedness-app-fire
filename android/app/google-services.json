@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267486725649",
+    "project_id": "firedisaster-dc74f",
+    "storage_bucket": "firedisaster-dc74f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267486725649:android:fd8604114fc523e46393b0",
+        "android_client_info": {
+          "package_name": "com.example.firedisaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATfr1OWK2L8TIK1nABGrtJdNHE0qH4r3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

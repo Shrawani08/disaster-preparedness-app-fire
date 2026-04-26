@@ -1,0 +1,7 @@
+/build/
+.dart_tool/
+.android/
+ios/Flutter/.last_build_id
+*.log
+*.lock
+android/local.properties

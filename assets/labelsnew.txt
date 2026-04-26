@@ -1,0 +1,4 @@
+high_fire
+low_fire
+medium_fire
+no_fire
